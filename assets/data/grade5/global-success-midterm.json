@@ -1,0 +1,240 @@
+{
+  "title": "Grade 5 – English Midterm Examination",
+  "durationMinutes": 45,
+  "sections": [
+    {
+      "id": "A",
+      "title": "SECTION A – PRONUNCIATION",
+      "instruction": "Find the word which has a different sound in the underlined part.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "prompt": "Find the word with a different sound in the underlined part.",
+          "options": [
+            { "text": "teachers", "underlined": "s" },
+            { "text": "desks", "underlined": "s" },
+            { "text": "rubbers", "underlined": "s" },
+            { "text": "rulers", "underlined": "s" }
+          ],
+          "correctIndex": 1
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "Find the word with a different sound in the underlined part.",
+          "options": [
+            { "text": "pencil", "underlined": "e" },
+            { "text": "help", "underlined": "e" },
+            { "text": "lesson", "underlined": "e" },
+            { "text": "new", "underlined": "e" }
+          ],
+          "correctIndex": 3
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "Find the word with a different sound in the underlined part.",
+          "options": [
+            { "text": "know", "underlined": "o" },
+            { "text": "close", "underlined": "o" },
+            { "text": "town", "underlined": "o" },
+            { "text": "sofa", "underlined": "o" }
+          ],
+          "correctIndex": 2
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "Find the word with a different sound in the underlined part.",
+          "options": [
+            { "text": "picture", "underlined": "i" },
+            { "text": "kitchen", "underlined": "i" },
+            { "text": "describe", "underlined": "i" },
+            { "text": "attic", "underlined": "i" }
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "B-I",
+      "title": "SECTION B – VOCABULARY AND GRAMMAR · PART I",
+      "instruction": "Choose A, B, C, or D for each gap in the following sentences.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "prompt": "We ______________ in a house in the countryside.",
+          "options": ["live", "living", "lives", "are live"],
+          "correctIndex": 0
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "It's hot today. I don't want to stay at home. I want______________ swimming.",
+          "options": ["go", "to go", "going", "goes"],
+          "correctIndex": 1
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "Listen! ______________ he singing in the bathroom?",
+          "options": ["Does", "Is", "Do", "Are"],
+          "correctIndex": 1
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "My mother likes______________ our summer holidays at the seaside.",
+          "options": ["spend", "spends", "spending", "is spending"],
+          "correctIndex": 2
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "Where are you, Hoa? – I'm downstairs. I ______________ to music.",
+          "options": ["to listen", "listen", "am listening", "listens"],
+          "correctIndex": 2
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "“How's your class this year?” “Great. ______________ forty-seven students, and they are good friends.”",
+          "options": ["It's", "They're", "There's", "There're"],
+          "correctIndex": 3
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "My mother also listens ______________ me when I’m sad.",
+          "options": ["to", "with", "for", "in"],
+          "correctIndex": 0
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "I'm always nervous when I'm______________ an exam.",
+          "options": ["taking", "making", "working", "writing"],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "B-II",
+      "title": "SECTION B – VOCABULARY AND GRAMMAR · PART II",
+      "instruction": "Put the verbs in brackets in the present simple tense or present continuous tense.",
+      "questions": [
+        {
+          "type": "fill",
+          "prompt": "I (meet) ______________ my uncle and aunt every day before breakfast.",
+          "acceptedAnswers": ["meet"]
+        },
+        {
+          "type": "fill",
+          "prompt": "You (have) ______________ dinner with Mr. Bean tonight?",
+          "acceptedAnswers": ["are having"]
+        },
+        {
+          "type": "fill",
+          "prompt": "Bob (not like) ______________ to listen to rock music.",
+          "acceptedAnswers": ["doesn't like", "does not like"]
+        },
+        {
+          "type": "fill",
+          "prompt": "The guests (leave) ______________ at 9 a.m. next Wednesday.",
+          "acceptedAnswers": ["are leaving"]
+        },
+        {
+          "type": "fill",
+          "prompt": "I (not go) ______________ to the party tomorrow afternoon.",
+          "acceptedAnswers": ["am not going", "'m not going", "I'm not going"]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "SECTION C – READING",
+      "instruction": "Read the text and mark the sentences as True (T) or False (F).",
+      "passage": {
+        "title": "Peter and his family",
+        "text": "Hi. My name is Peter and I live in Sydney with my family. We live in a large house. The house has a living room, a kitchen, four bedrooms, three bathrooms, and a big backyard. There are many beautiful flowers in the yard, especially in summer.\n\nMy elder sister, Sue, is a student at the Law University. My younger brother Bill is a student at a secondary school near my house. My father works in an office 20 kilometers from our house. My mother is a nurse. She works in a small hospital. She always gets up early to cook breakfast for us. I am a student. I go to the same school with my brother. We live very happily and I am very lucky to have a wonderful family."
+      },
+      "questions": [
+        {
+          "type": "true-false",
+          "prompt": "Peter lives in Australia.",
+          "correctAnswer": true
+        },
+        {
+          "type": "true-false",
+          "prompt": "There are eight rooms in Peter’s house.",
+          "correctAnswer": false
+        },
+        {
+          "type": "true-false",
+          "prompt": "Sue is a student at Law University.",
+          "correctAnswer": true
+        },
+        {
+          "type": "true-false",
+          "prompt": "Peter’s school is far from his house.",
+          "correctAnswer": false
+        },
+        {
+          "type": "true-false",
+          "prompt": "Peter likes his family very much.",
+          "correctAnswer": true
+        }
+      ]
+    },
+    {
+      "id": "D-I",
+      "title": "SECTION D – WRITING · PART I",
+      "instruction": "Use the words given and other words to make sentences.",
+      "questions": [
+        {
+          "type": "sentence",
+          "prompt": "Mrs. Hoa / our / English / teacher.",
+          "acceptedAnswers": [
+            "Mrs. Hoa is our English teacher.",
+            "Mrs. Hoa is our teacher of English."
+          ]
+        },
+        {
+          "type": "sentence",
+          "prompt": "There / six coloured pencils / my friend’s box.",
+          "acceptedAnswers": [
+            "There are six coloured pencils in my friend's box."
+          ]
+        },
+        {
+          "type": "sentence",
+          "prompt": "Where / Mrs. Lan / live / ?",
+          "acceptedAnswers": [
+            "Where does Mrs. Lan live?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-II",
+      "title": "SECTION D – WRITING · PART II",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first. Do not change the given word. Use 2–5 words in the gap.",
+      "questions": [
+        {
+          "type": "transformation",
+          "prompt": "The dog is to the left of the sofa and to the right of the wardrobe.",
+          "keyword": "between",
+          "prefix": "The dog ",
+          "suffix": " the wardrobe.",
+          "acceptedAnswers": ["is between the sofa and"]
+        },
+        {
+          "type": "transformation",
+          "prompt": "Tom's bedroom has two bookshelves.",
+          "keyword": "in",
+          "prefix": "There ",
+          "suffix": " Tom's bedroom.",
+          "acceptedAnswers": ["are two bookshelves in"]
+        },
+        {
+          "type": "transformation",
+          "prompt": "I don’t have a bookshelf in my bedroom.",
+          "keyword": "isn't",
+          "prefix": "There ",
+          "suffix": " in my bedroom.",
+          "acceptedAnswers": ["isn't a bookshelf"]
+        }
+      ]
+    }
+  ]
+}

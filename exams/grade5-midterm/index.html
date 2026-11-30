@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#24B7BD">
+    <title>Grade 5 – English Midterm Examination</title>
+    <link rel="stylesheet" href="../../assets/css/variables.css">
+    <link rel="stylesheet" href="../../assets/css/layout.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="exam-page">
+        <a class="back-link" href="../../grade5/index.html">← Back to Grade 5</a>
+        <header class="exam-heading">
+            <p class="eyebrow">GLOBAL SUCCESS · GRADE 5</p>
+            <h1 id="examTitle">Grade 5 – English Midterm Examination</h1>
+            <p class="exam-subtitle">A. Pronunciation · B. Vocabulary and Grammar · C. Reading · D. Writing</p>
+        </header>
+
+        <section id="startScreen" class="surface start-card">
+            <h2>Before you begin</h2>
+            <p class="intro">You have <strong>45 minutes</strong> to complete 28 questions. Read each instruction carefully. Your answers and the answer key will be shown after you submit.</p>
+            <ul class="instructions">
+                <li>Answer every question you can; unanswered questions receive no points.</li>
+                <li>For writing questions, type the complete sentence or the words needed in the gap.</li>
+                <li>Each question is worth an equal share of the 10-point total.</li>
+                <li>You can use the question numbers to move between questions.</li>
+                <li>The exam submits automatically when the timer reaches zero.</li>
+            </ul>
+            <form id="studentForm" class="student-form">
+                <label>
+                    Student name
+                    <input id="studentName" name="studentName" type="text" autocomplete="name" required maxlength="100">
+                </label>
+                <label>
+                    Class
+                    <input id="studentClass" name="studentClass" type="text" required maxlength="40">
+                </label>
+                <button id="startButton" class="primary-button" type="submit" disabled>Start examination</button>
+                <p id="loadStatus" class="status-message" role="status">Loading exam questions…</p>
+            </form>
+        </section>
+
+        <section id="examScreen" class="exam-screen" hidden>
+            <div class="timer-bar" id="timerBar">
+                <div>
+                    <span class="timer-label">Time remaining</span>
+                    <span id="timer" class="timer" role="timer" aria-live="off">45:00</span>
+                </div>
+                <p id="timerWarning" class="timer-warning" role="status" hidden>Five minutes remaining. Please finish and submit your exam.</p>
+                <span id="progressSummary" class="progress-summary"></span>
+            </div>
+            <div class="exam-layout">
+                <aside class="navigator-panel surface">
+                    <h2>Questions</h2>
+                    <p class="navigator-hint">Select a number to move to that question.</p>
+                    <nav id="questionNavigator" class="question-navigator" aria-label="Question navigation"></nav>
+                    <div class="navigator-legend" aria-label="Question status legend">
+                        <span><i class="legend-dot unanswered"></i>Not answered</span>
+                        <span><i class="legend-dot answered"></i>Answered</span>
+                    </div>
+                </aside>
+                <main class="question-column">
+                    <div id="questionContainer"></div>
+                    <div class="question-controls">
+                        <button id="previousButton" class="secondary-button" type="button">← Previous</button>
+                        <span id="questionPosition" class="question-position"></span>
+                        <button id="nextButton" class="primary-button" type="button">Next →</button>
+                        <button id="submitButton" class="submit-button" type="button">Submit exam</button>
+                    </div>
+                </main>
+            </div>
+        </section>
+
+        <section id="resultsScreen" class="results-screen" hidden>
+            <div class="surface results-summary">
+                <p class="eyebrow">EXAM RESULTS</p>
+                <h2>Examination complete</h2>
+                <p id="submissionMessage" class="submission-message"></p>
+                <dl class="student-results">
+                    <div><dt>Student</dt><dd id="resultName"></dd></div>
+                    <div><dt>Class</dt><dd id="resultClass"></dd></div>
+                </dl>
+                <p class="final-score"><span id="resultScore">0.0</span><span> / 10</span></p>
+                <p id="resultPercentage" class="result-percentage"></p>
+                <div class="result-counts">
+                    <div><strong id="correctCount">0</strong><span>Correct</span></div>
+                    <div><strong id="incorrectCount">0</strong><span>Incorrect</span></div>
+                    <div><strong id="unansweredCount">0</strong><span>Unanswered</span></div>
+                </div>
+                <nav id="reviewNavigator" class="question-navigator review-navigator" aria-label="Review question navigation"></nav>
+            </div>
+            <div class="review-heading">
+                <p class="eyebrow">ANSWER REVIEW</p>
+                <h2>Review the examination</h2>
+                <p>Correct answers are revealed here. Explanations appear when they are available in the supplied answer key.</p>
+            </div>
+            <div id="reviewContainer" class="review-container"></div>
+        </section>
+    </main>
+
+    <script src="render.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
